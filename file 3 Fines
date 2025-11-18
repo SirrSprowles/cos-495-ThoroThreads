@@ -1,1 +1,83 @@
+<LAUNDRY_FINE_RECORDS>
+    <FINE fineCode="L1" amount="5.00">
+        <description>Leaving clothes in washer or dryer beyond 15 minutes after cycle ends</description>
+        <penaltyType>Per Incident</penaltyType>
+    </FINE>
+    <FINE fineCode="L2" amount="15.00">
+        <description>Removing another student’s laundry without authorization</description>
+        <penaltyType>Per Incident</penaltyType>
+    </FINE>
+    <FINE fineCode="L3" amount="20.00">
+        <description>Abandoning laundry in the facility overnight</description>
+        <penaltyType>Per Incident</penaltyType>
+    </FINE>
+    <FINE fineCode="L4" amount="25.00+">
+        <description>Overloading or misusing machines resulting in malfunction or damage</description>
+        <note>Plus cost of repair</note>
+    </FINE>
+    <FINE fineCode="L5" amount="10.00">
+        <description>Spilling detergent, bleach, or other substances and failing to clean up</description>
+        <penaltyType>Per Incident</penaltyType>
+    </FINE>
+    <FINE fineCode="L6" amount="5.00">
+        <description>Leaving lint, trash, or personal items in machines or facility</description>
+        <penaltyType>Per Incident</penaltyType>
+    </FINE>
+    <FINE fineCode="L7" amount="10.00">
+        <description>Using more than two machines at once during peak hours</description>
+        <penaltyType>Per Incident</penaltyType>
+    </FINE>
+    <FINE fineCode="L8" amount="10.00">
+        <description>Using another student’s laundry supplies without permission</description>
+        <penaltyType>Per Incident</penaltyType>
+    </FINE>
+    <FINE fineCode="L9" amount="20.00+">
+        <description>Causing damage to another student’s clothing through negligence</description>
+        <note>Plus replacement cost</note>
+    </FINE>
+    <FINE fineCode="L10" amount="15.00">
+        <description>Failure to pay fines within 14 days</description>
+        <note>Additional late fee</note>
+    </FINE>
+    <FINE fineCode="L11" amount="25.00+">
+        <description>Forcing machine doors open or tampering with machine settings</description>
+        <note>Plus repair if needed</note>
+    </FINE>
+    <FINE fineCode="L12" amount="10.00">
+        <description>Blocking or reserving machines with baskets, bags, or other items</description>
+        <penaltyType>Per Incident</penaltyType>
+    </FINE>
+    <FINE fineCode="L13" amount="5.00">
+        <description>Eating or drinking in the laundry facility</description>
+        <penaltyType>Per Incident</penaltyType>
+    </FINE>
+    <FINE fineCode="L14" amount="10.00">
+        <description>Leaving laundry baskets, bags, or personal belongings unattended for over 24 hours</description>
+        <penaltyType>Per Incident</penaltyType>
+    </FINE>
+    <FINE fineCode="L15" amount="30.00+">
+        <description>Use of dye, paint, or other prohibited substances in machines</description>
+        <note>Plus cleaning/repair cost</note>
+    </FINE>
+    <FINE fineCode="L16" amount="15.00">
+        <description>Unauthorized use of staff-only sinks, outlets, or storage areas</description>
+        <penaltyType>Per Incident</penaltyType>
+    </FINE>
+    <FINE fineCode="L17" amount="10.00">
+        <description>Failure to report a broken or malfunctioning machine</description>
+        <penaltyType>Per Incident</penaltyType>
+    </FINE>
+    <FINE fineCode="L18" amount="20.00">
+        <description>Sleeping, loitering, or inappropriate conduct in laundry facility</description>
+        <penaltyType>Per Incident</penaltyType>
+    </FINE>
+    <FINE fineCode="L19" amount="25.00">
+        <description>Blocking aisles, exits, or fire safety equipment with laundry items</description>
+        <penaltyType>Per Incident</penaltyType>
+    </FINE>
+    <FINE fineCode="L20" amount="20.00">
+        <description>Disrespectful behavior toward staff or other students in the laundry facility</description>
+        <penaltyType>Per Incident</penaltyType>
+    </FINE>
+</LAUNDRY_FINE_RECORDS>
 
