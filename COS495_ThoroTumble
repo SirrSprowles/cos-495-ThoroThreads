@@ -1,0 +1,20 @@
+<div id="colorblind-controls">
+    <button onclick="setColorMode('normal')">Normal</button>
+    <button onclick="setColorMode('grayscale')">Black & White</button>
+    <button onclick="setColorMode('protanopia')">Protanopia</button>
+    <button onclick="setColorMode('deuteranopia')">Deuteranopia</button>
+    <button onclick="setColorMode('tritanopia')">Tritanopia</button>
+    <button onclick="setColorMode('highcontrast')">High Contrast</button>
+</div>
+
+
+
+
+
+
+
+<div id="ada-controls">
+    <button onclick="toggleBW()">Black & White Mode</button>
+    <button onclick="toggleFont()">Toggle Large Font</button>
+    <button onclick="toggleMagnify()">Toggle Magnifier</button>
+</div>
